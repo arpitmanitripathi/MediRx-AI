@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handwritten Prescription OCR</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-stethoscope"></i>
+                    <h1>Prescription OCR</h1>
+                </div>
+                <p class="subtitle">AI-Powered Handwritten Prescription Reader</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Upload Section -->
+            <section class="upload-section">
+                <div class="upload-container">
+                    <div class="upload-area" id="uploadArea">
+                        <div class="upload-content">
+                            <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                            <h3>Upload Prescription Image</h3>
+                            <p>Drag & drop your prescription image here or click to browse</p>
+                            <div class="upload-formats">
+                                <small>Supported: JPG, PNG, GIF, BMP, TIFF, WEBP (Max 10MB)</small>
+                            </div>
+                        </div>
+                        <input type="file" id="fileInput" accept="image/*" hidden>
+                    </div>
+                    
+                    <!-- Upload Button -->
+                    <button class="upload-btn" id="uploadBtn" disabled>
+                        <i class="fas fa-magic"></i>
+                        Extract Text with AI
+                    </button>
+                </div>
+            </section>
+
+            <!-- Preview Section -->
+            <section class="preview-section" id="previewSection" style="display: none;">
+                <div class="preview-container">
+                    <h3><i class="fas fa-image"></i> Uploaded Image</h3>
+                    <div class="image-preview">
+                        <img id="previewImage" alt="Prescription Preview">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section class="results-section" id="resultsSection" style="display: none;">
+                <div class="results-container">
+                    <div class="results-header">
+                        <h3><i class="fas fa-eye"></i> Extracted Text</h3>
+                        <div class="results-actions">
+                            <button class="copy-btn" id="copyBtn" title="Copy to clipboard">
+                                <i class="fas fa-copy"></i>
+                            </button>
+                            <button class="clear-btn" id="clearBtn" title="Clear results">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="extracted-text" id="extractedText">
+                        <!-- Extracted text will be displayed here -->
+                    </div>
+                    
+                    <div class="processing-info" id="processingInfo">
+                        <!-- Processing information will be displayed here -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Loading Section -->
+            <section class="loading-section" id="loadingSection" style="display: none;">
+                <div class="loading-container">
+                    <div class="spinner"></div>
+                    <h3>Processing with AI Model...</h3>
+                    <p>Using pretrained TrOCR for handwriting recognition</p>
+                    <div class="progress-steps">
+                        <div class="step active" id="step1">
+                            <i class="fas fa-upload"></i>
+                            <span>Upload Complete</span>
+                        </div>
+                        <div class="step" id="step2">
+                            <i class="fas fa-image"></i>
+                            <span>Image Processing</span>
+                        </div>
+                        <div class="step" id="step3">
+                            <i class="fas fa-brain"></i>
+                            <span>AI Text Extraction</span>
+                        </div>
+                        <div class="step" id="step4">
+                            <i class="fas fa-check"></i>
+                            <span>Complete</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Error Section -->
+            <section class="error-section" id="errorSection" style="display: none;">
+                <div class="error-container">
+                    <i class="fas fa-exclamation-triangle error-icon"></i>
+                    <h3>Processing Error</h3>
+                    <p id="errorMessage">An error occurred while processing your image.</p>
+                    <button class="retry-btn" id="retryBtn">
+                        <i class="fas fa-redo"></i>
+                        Try Again
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="model-info">
+                    <h4>🤖 AI Model Information</h4>
+                    <p><strong>Models:</strong> Microsoft TrOCR + EasyOCR (Dual OCR System)</p>
+                    <p><strong>Type:</strong> Pretrained handwritten & printed text recognition</p>
+                    <p><strong>Training:</strong> No training required - inference only</p>
+                    <p><strong>Specialized:</strong> Medical prescription text extraction</p>
+                </div>
+                <div class="tech-stack">
+                    <h4>🛠 Technology Stack</h4>
+                    <p><strong>Frontend:</strong> HTML5, CSS3, JavaScript</p>
+                    <p><strong>Backend:</strong> Python Flask, REST API</p>
+                    <p><strong>AI:</strong> PyTorch, Hugging Face Transformers, EasyOCR</p>
+                    <p><strong>Processing:</strong> Advanced image preprocessing with OpenCV</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Prescription OCR - Enhanced Dual OCR System</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

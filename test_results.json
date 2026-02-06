@@ -1,0 +1,128 @@
+{
+  "timestamp": "2026-02-05 19:14:00",
+  "total_tests": 10,
+  "successful_tests": 10,
+  "failed_tests": 0,
+  "results": [
+    {
+      "image": "prescription_chronic_care_diabetes.png",
+      "category": "Chronic Care",
+      "success": true,
+      "text": "Chronic Care Management Wellness Medical Center Patient: Davis Dr; Robert Chen, MD Intemal Medicine DOB: 03/15/1965 DEA#: BC1234567 Conditions: Diabetes, Hypertension Date: 02/05/2024 R DIABETES MANAGEMENT: 1. Metformin XR 100Omg Take tablet twice daily with meals Quantity: 60 tablets Refills: 2. Insulin Lantus 100 units{ml Inject 20 units subcutaneously once daily at bedtime Quantity: vial Refills: HYPERTENSION MANAGEMENT: 3. Lisinopril 2Omg Take tablet daily in moming Monitor blood pressure weekly Quantity: 90 tablets Refills: Amlodipine Smg Take tablet daily Quantity: 90 tablets Refills: PREVENTIVE CARE: Aspirin 81mg (Low dose) Take tablet daily for cardiovascular protection Quantity: 90 tablets Refills: 11 Next Appointment: 05/05/2024 Patient Portal: wellness med.com Maly",
+      "text_length": 786,
+      "word_count": 108,
+      "confidence": 0.8832656372492445,
+      "processing_time": 27.674090147018433,
+      "method_used": "EasyOCR",
+      "request_time": 27.70097255706787
+    },
+    {
+      "image": "prescription_clear_text.png",
+      "category": "Clear Text",
+      "success": true,
+      "text": "Dr: John Smith Amoxicillin 50Omg Take 2 tablets twice daily Duration: days Refills: 1",
+      "text_length": 85,
+      "word_count": 14,
+      "confidence": 0.9317622329773252,
+      "processing_time": 18.817180633544922,
+      "method_used": "EasyOCR",
+      "request_time": 18.8367338180542
+    },
+    {
+      "image": "prescription_detailed_multiline.png",
+      "category": "Complex Layout",
+      "success": true,
+      "text": "Medical Center Prescription Dr: Sarah Johnson, MD Patient: John Doe Internal Medicine DOB: 01/15/1980 License #: 12345 Date: 02/05/2024 R 1. Lisinopril lOmg Take tablet daily Quantity: 30 tablets Refills: 2. Metformin 500mg Take 2 tablets twice daily with meals Quantity: 120 tablets Refills: 3 3. Aspirin 8lmg Take tablet daily Quantity: 90 tablets Refills: 6 Dr; Sarah Iohnson DEA #: Bl1234567",
+      "text_length": 395,
+      "word_count": 62,
+      "confidence": 0.8676325194160631,
+      "processing_time": 28.743783950805664,
+      "method_used": "EasyOCR",
+      "request_time": 28.766099452972412
+    },
+    {
+      "image": "prescription_emergency_urgent.png",
+      "category": "Emergency/Urgent",
+      "success": true,
+      "text": "EMERGENCY PRESCRIPTION Dr: Michael Brown, MD Patient: Jane Smith Emergency Medicine Date: 02/05/2024 URGENT R 1. Epinephrine Auto-Injector 0.3mg Use immediately for severe allergic reaction Quantity: injectors No substitutions 2 . Prednisone 20mg Take tablets daily for days Quantity: 15 tablets No refills 3. Benadryl 25mg Take capsules every hours as needed Quantity: 20 capsules EMERGENCY DISPENSE IMMEDIATELY Dr: Michael Brown License: EM789",
+      "text_length": 445,
+      "word_count": 63,
+      "confidence": 0.9081074248520041,
+      "processing_time": 49.880741119384766,
+      "method_used": "EasyOCR",
+      "request_time": 49.89675569534302
+    },
+    {
+      "image": "prescription_handwritten_basic.png",
+      "category": "Handwritten",
+      "success": true,
+      "text": "Aspirin 325mg Take daily Dr Smith",
+      "text_length": 33,
+      "word_count": 6,
+      "confidence": 0.8679122065334994,
+      "processing_time": 37.641374826431274,
+      "method_used": "EasyOCR",
+      "request_time": 37.67775630950928
+    },
+    {
+      "image": "prescription_handwritten_style.png",
+      "category": "Handwritten",
+      "success": true,
+      "text": "Dr: Amanda Taylor Family Medicine Patient: Alex Rodriguez Date: 2/5/24 Rx Ibuprofen 400mg Take 1-2 tabs q6h PRN pain #30 tabs; no refills Omeprazole 20mg Take cap daily before breakfast #30 caps, refills Follow up in 2 weeks Dr Amanda Taylor; MD DEA#: AT9876543",
+      "text_length": 261,
+      "word_count": 44,
+      "confidence": 0.8691842330560968,
+      "processing_time": 24.05514121055603,
+      "method_used": "EasyOCR",
+      "request_time": 24.106837034225464
+    },
+    {
+      "image": "prescription_mixed_format.png",
+      "category": "Mixed Format",
+      "success": true,
+      "text": "Dr. Smith Take 2 tablets daily with food Refills: 2",
+      "text_length": 51,
+      "word_count": 10,
+      "confidence": 0.8939968011228093,
+      "processing_time": 25.25252389907837,
+      "method_used": "EasyOCR",
+      "request_time": 25.309159755706787
+    },
+    {
+      "image": "prescription_pediatric_child.png",
+      "category": "Pediatric",
+      "success": true,
+      "text": "PEDIATRIC PRESCRIPTION Dr: Lisa Wilson, MD Patient: Tommy Johnson (Age: 6) Pediatrics Weight: 22kg Date: 02/05/2024 R 1. Children's Tylenol 160mg/Sml Give 7.Sml every 4-6 hours as needed for fever Maximum doses in 24 hours Quantity: 12Oml bottle Amoxicillin Suspension 250mg/sml Give Sml twice daily for 10 days Take with food Quantity: 10Oml bottle 3. Children's Multivitamin Give gummy daily with breakfast Dr: Lisa Wilson Pediatric License= PD456",
+      "text_length": 449,
+      "word_count": 68,
+      "confidence": 0.8575117481761461,
+      "processing_time": 22.613849878311157,
+      "method_used": "EasyOCR",
+      "request_time": 22.631671667099
+    },
+    {
+      "image": "prescription_printed_complex.png",
+      "category": "Complex Layout",
+      "success": true,
+      "text": "1953 1954",
+      "text_length": 9,
+      "word_count": 2,
+      "confidence": 0.59,
+      "processing_time": 24.851267099380493,
+      "method_used": "TrOCR",
+      "request_time": 24.924506664276123
+    },
+    {
+      "image": "prescription_psychiatric_specialty.png",
+      "category": "Specialty",
+      "success": true,
+      "text": "PSYCHIATRIC SERVICES Dr: Jennifer Kim, MD, PhD Patient: Michael Thompson Psychiatry & Behaviora Health Date: 02/05/2024 Diagnosis: Major Depression R 1. Sertraline 50mg Take tablet daily in moming with food Start date: 02/05/2024 Quantity: 30 tablets Refills: 2 . Lorazepam 0.Smg Take tablet as needed for anxiety Do not exceed tablets in 24 hours Quantity: 15 tablets No refills Schedule next ppointment in weeks Monitor for side effects Dr: Jennifer Kim License= Py567890 Crisis Hotline: ~800-CRISIS",
+      "text_length": 501,
+      "word_count": 76,
+      "confidence": 0.8648478741515463,
+      "processing_time": 22.070016860961914,
+      "method_used": "EasyOCR",
+      "request_time": 22.086498260498047
+    }
+  ]
+}
